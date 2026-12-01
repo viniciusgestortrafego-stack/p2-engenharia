@@ -49,8 +49,8 @@ app.use(express.static(publicDirectory, {
   }
 }));
 
-app.get('*', (_request, response) => {
-  response.sendFile(path.join(publicDirectory, 'index.html'));
+app.use((_request, response) => {
+  response.status(404).sendFile(path.join(publicDirectory, '404.html'));
 });
 
 app.listen(port, '0.0.0.0', () => {
