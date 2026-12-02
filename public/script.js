@@ -48,6 +48,25 @@ if (leadForm && leadFrame) {
   const status = leadForm.querySelector(".form-status");
   let awaitingResponse = false;
   let timeoutId;
+  let leadName = "";
+
+  const showWhatsappOption = () => {
+    const firstName = leadName.split(/\s+/)[0];
+    const message = firstName
+      ? `Olá, sou ${firstName}. Acabei de me cadastrar no site da P2 e quero falar sobre o meu caso.`
+      : "Olá, acabei de me cadastrar no site da P2 e quero falar sobre o meu caso.";
+    status.innerHTML = "";
+    const text = document.createElement("span");
+    text.textContent = "Recebemos seus dados. Quer adiantar o atendimento? Fale agora com a P2 pelo WhatsApp.";
+    const link = document.createElement("a");
+    link.className = "button primary form-whatsapp";
+    link.href = `https://wa.me/5511953543812?text=${encodeURIComponent(message)}`;
+    link.target = "_blank";
+    link.rel = "noreferrer";
+    link.innerHTML = "Continuar no WhatsApp <span aria-hidden=\"true\">↗</span>";
+    status.append(text, link);
+    status.classList.remove("is-error");
+  };
 
   const restoreButton = () => {
     submitButton.disabled = false;
@@ -60,8 +79,7 @@ if (leadForm && leadFrame) {
     awaitingResponse = false;
     restoreButton();
     leadForm.reset();
-    status.textContent = "Recebemos seus dados. A P2 entrará em contato.";
-    status.classList.remove("is-error");
+    showWhatsappOption();
   };
 
   leadForm.addEventListener("submit", event => {
@@ -72,6 +90,7 @@ if (leadForm && leadFrame) {
       return;
     }
     awaitingResponse = true;
+    leadName = (leadForm.elements.nome?.value || "").trim();
     status.textContent = "Enviando seus dados…";
     status.classList.remove("is-error");
     submitButton.disabled = true;
@@ -97,8 +116,7 @@ if (leadForm && leadFrame) {
     restoreButton();
     if (payload.status === "success") {
       leadForm.reset();
-      status.textContent = "Recebemos seus dados. A P2 entrará em contato.";
-      status.classList.remove("is-error");
+      showWhatsappOption();
     } else {
       status.textContent = "Não foi possível registrar os dados. Tente novamente ou fale pelo WhatsApp.";
       status.classList.add("is-error");
