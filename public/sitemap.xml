@@ -2,6 +2,47 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://p2engenhariaeavaliacoes.com.br/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://p2engenhariaeavaliacoes.com.br/avaliacao-de-imoveis-guarulhos</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://p2engenhariaeavaliacoes.com.br/avaliacao-de-imoveis-sao-paulo</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://p2engenhariaeavaliacoes.com.br/inspecao-predial-guarulhos</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://p2engenhariaeavaliacoes.com.br/inspecao-predial-sao-paulo</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://p2engenhariaeavaliacoes.com.br/engenharia-diagnostica-guarulhos</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://p2engenhariaeavaliacoes.com.br/perito-engenheiro-pericia-guarulhos</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://p2engenhariaeavaliacoes.com.br/vistoria-de-imoveis-guarulhos</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://p2engenhariaeavaliacoes.com.br/reformas-e-obras-guarulhos</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>

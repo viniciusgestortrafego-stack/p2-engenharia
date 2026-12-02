@@ -40,6 +40,7 @@ app.use(express.static(publicDirectory, {
   etag: true,
   maxAge: isProduction ? '7d' : 0,
   index: 'index.html',
+  extensions: ['html'],
   setHeaders(response, filePath) {
     if (filePath.endsWith('.html')) {
       response.setHeader('Cache-Control', 'no-cache');
