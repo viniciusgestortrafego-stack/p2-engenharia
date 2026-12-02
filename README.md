@@ -28,3 +28,14 @@ Abra `http://localhost:3000`.
 7. Faça uma implantação e teste `/health`, o formulário, os vídeos e o WhatsApp.
 
 O servidor utiliza automaticamente a variável `PORT` fornecida pela Hostinger.
+
+## Páginas de serviço (SEO)
+
+As páginas por serviço e cidade (`public/*-guarulhos.html`, `public/*-sao-paulo.html`) e o `public/sitemap.xml` são geradas por `scripts/gerar-paginas.js`.
+Para alterar textos, títulos ou perguntas frequentes, edite esse arquivo e rode:
+
+```bash
+npm run paginas
+```
+
+Depois envie os arquivos gerados junto com a alteração.
