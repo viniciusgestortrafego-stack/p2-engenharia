@@ -14,6 +14,7 @@ html{scroll-behavior:smooth;scroll-padding-top:96px}
 .form-consent{margin:11px 0 0;color:#85857c!important;font-size:11px!important;line-height:1.45!important}
 .form-status{min-height:19px;margin:5px 0 0;color:#f6c900!important;font-size:12px!important;font-weight:600}
 .form-status.is-error{color:#ff8b78!important}
+.form-status span{display:block}.form-status .form-whatsapp{display:flex;width:100%;margin-top:12px;background:#25d366;color:#0b2e17!important;font-size:15px}.form-status .form-whatsapp span{display:inline}
 .lead-submit-frame{position:absolute;width:1px;height:1px;border:0;clip:rect(0 0 0 0);overflow:hidden}
 .mobile-cta{transition:transform .25s ease,opacity .25s ease}
 .mobile-cta.is-hidden{transform:translateY(120%);opacity:0;pointer-events:none}
@@ -28,7 +29,7 @@ html{scroll-behavior:smooth;scroll-padding-top:96px}
 .service-card:nth-child(4) .service-media img{object-position:center 58%}
 .service-card h3,.service-card>p,.service-card .tags{margin-left:26px;margin-right:26px}
 .service-card .tags{margin-bottom:30px}
-.footer-links{display:flex;align-items:center;gap:12px}
+.footer-links{display:flex;align-items:center;gap:12px}.footer-links a{white-space:nowrap}footer .brand{flex-shrink:0}
 .footer-credits{background:var(--dark);color:rgba(255,255,255,.7);text-align:center;font-size:13px;padding:16px max(24px,calc((100vw - 1240px)/2))}.footer-credits p{margin:0}.footer-credits a{color:var(--gold);font-weight:700}.footer-credits a:hover{text-decoration:underline}
 .instagram-link{width:44px;height:44px;display:grid;place-items:center;color:#f6c900;border:1px solid #45453d;transition:border-color .2s,background .2s}
 .instagram-link:hover{background:#f6c900;color:#11110f;border-color:#f6c900}
